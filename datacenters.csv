@@ -2,7 +2,6 @@
 1.178.4.0,1.178.11.255,Amazon AWS,http://www.amazon.com/aws/
 1.178.16.0,1.178.31.255,Amazon AWS,http://www.amazon.com/aws/
 1.178.64.0,1.178.65.255,Amazon AWS,http://www.amazon.com/aws/
-1.178.86.0,1.178.86.255,Amazon AWS,http://www.amazon.com/aws/
 1.178.88.0,1.178.95.255,Amazon AWS,http://www.amazon.com/aws/
 1.178.100.0,1.178.103.255,Amazon AWS,http://www.amazon.com/aws/
 1.178.174.0,1.178.174.255,Amazon AWS,http://www.amazon.com/aws/
@@ -280,6 +279,7 @@
 16.15.0.0,16.15.135.255,Amazon AWS,http://www.amazon.com/aws/
 16.15.156.0,16.16.255.255,Amazon AWS,http://www.amazon.com/aws/
 16.18.0.0,16.19.255.255,Amazon AWS,http://www.amazon.com/aws/
+16.21.96.0,16.21.111.255,Amazon AWS,http://www.amazon.com/aws/
 16.22.0.0,16.22.255.255,Amazon AWS,http://www.amazon.com/aws/
 16.24.0.0,16.28.255.255,Amazon AWS,http://www.amazon.com/aws/
 16.50.0.0,16.52.255.255,Amazon AWS,http://www.amazon.com/aws/

@@ -25,7 +25,7 @@
 3.5.172.0,3.5.175.255,Amazon AWS,http://www.amazon.com/aws/
 3.5.180.0,3.5.199.255,Amazon AWS,http://www.amazon.com/aws/
 3.5.202.0,3.32.255.255,Amazon AWS,http://www.amazon.com/aws/
-3.34.0.0,3.45.143.255,Amazon AWS,http://www.amazon.com/aws/
+3.34.0.0,3.45.159.255,Amazon AWS,http://www.amazon.com/aws/
 3.64.0.0,3.99.255.255,Amazon AWS,http://www.amazon.com/aws/
 3.101.0.0,3.115.255.255,Amazon AWS,http://www.amazon.com/aws/
 3.120.0.0,3.151.255.255,Amazon AWS,http://www.amazon.com/aws/
@@ -1038,6 +1038,7 @@
 51.0.29.128,51.0.29.143,Amazon AWS,http://www.amazon.com/aws/
 51.0.31.0,51.0.31.255,Amazon AWS,http://www.amazon.com/aws/
 51.0.64.0,51.0.143.255,Amazon AWS,http://www.amazon.com/aws/
+51.0.248.0,51.0.248.255,Amazon AWS,http://www.amazon.com/aws/
 51.0.251.0,51.0.252.255,Amazon AWS,http://www.amazon.com/aws/
 51.4.0.0,51.5.255.255,Microsoft Azure,http://www.windowsazure.com/en-us/
 51.8.0.0,51.8.255.255,Microsoft Azure,http://www.windowsazure.com/en-us/
@@ -1285,6 +1286,7 @@
 64.111.16.0,64.111.31.255,Data 102,http://data102.com/
 64.111.96.0,64.111.127.255,Dreamhost,http://www.dreamhost.com/
 64.113.192.0,64.113.195.255,Amazon AWS,http://www.amazon.com/aws/
+64.113.200.0,64.113.207.255,Amazon AWS,http://www.amazon.com/aws/
 64.113.223.0,64.113.223.255,Amazon AWS,http://www.amazon.com/aws/
 64.118.80.0,64.118.95.255,4rweb.com,http://4rweb.com/
 64.119.160.0,64.119.191.255,latisys,http://www.latisys.com/

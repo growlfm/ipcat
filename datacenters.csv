@@ -1054,6 +1054,7 @@
 56.136.0.0,56.137.255.255,Amazon AWS,http://www.amazon.com/aws/
 56.155.0.0,56.155.255.255,Amazon AWS,http://www.amazon.com/aws/
 56.228.0.0,56.228.255.255,Amazon AWS,http://www.amazon.com/aws/
+56.244.0.0,56.244.255.255,Amazon AWS,http://www.amazon.com/aws/
 57.150.0.0,57.158.1.255,Microsoft Azure,http://www.windowsazure.com/en-us/
 57.158.5.0,57.158.17.55,Microsoft Azure,http://www.windowsazure.com/en-us/
 57.158.17.60,57.175.255.255,Microsoft Azure,http://www.windowsazure.com/en-us/

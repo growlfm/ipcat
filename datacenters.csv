@@ -2,7 +2,6 @@
 1.178.4.0,1.178.11.255,Amazon AWS,http://www.amazon.com/aws/
 1.178.16.0,1.178.31.255,Amazon AWS,http://www.amazon.com/aws/
 1.178.64.0,1.178.65.255,Amazon AWS,http://www.amazon.com/aws/
-1.178.86.0,1.178.86.255,Amazon AWS,http://www.amazon.com/aws/
 1.178.88.0,1.178.95.255,Amazon AWS,http://www.amazon.com/aws/
 1.178.100.0,1.178.103.255,Amazon AWS,http://www.amazon.com/aws/
 1.178.174.0,1.178.174.255,Amazon AWS,http://www.amazon.com/aws/
@@ -224,7 +223,7 @@
 15.240.0.0,15.241.255.255,Amazon AWS,http://www.amazon.com/aws/
 15.252.0.0,15.254.255.255,Amazon AWS,http://www.amazon.com/aws/
 16.4.0.0,16.4.255.255,Amazon AWS,http://www.amazon.com/aws/
-16.15.0.0,16.15.135.255,Amazon AWS,http://www.amazon.com/aws/
+16.15.0.0,16.15.147.255,Amazon AWS,http://www.amazon.com/aws/
 16.15.156.0,16.16.255.255,Amazon AWS,http://www.amazon.com/aws/
 16.18.0.0,16.19.255.255,Amazon AWS,http://www.amazon.com/aws/
 16.22.0.0,16.22.255.255,Amazon AWS,http://www.amazon.com/aws/
@@ -492,7 +491,8 @@
 34.183.50.0,34.183.61.255,Google Cloud,https://cloud.google.com/
 34.183.66.0,34.183.125.255,Google Cloud,https://cloud.google.com/
 34.183.128.0,34.183.133.255,Google Cloud,https://cloud.google.com/
-34.183.136.0,34.183.177.255,Google Cloud,https://cloud.google.com/
+34.183.136.0,34.183.178.255,Google Cloud,https://cloud.google.com/
+34.183.184.0,34.183.207.255,Google Cloud,https://cloud.google.com/
 34.184.0.0,34.184.9.255,Google Cloud,https://cloud.google.com/
 34.184.12.0,34.184.19.255,Google Cloud,https://cloud.google.com/
 34.184.22.0,34.184.27.255,Google Cloud,https://cloud.google.com/
@@ -500,7 +500,8 @@
 34.184.40.0,34.184.59.255,Google Cloud,https://cloud.google.com/
 34.184.64.0,34.184.123.255,Google Cloud,https://cloud.google.com/
 34.184.126.0,34.184.139.255,Google Cloud,https://cloud.google.com/
-34.184.142.0,34.184.176.255,Google Cloud,https://cloud.google.com/
+34.184.142.0,34.184.177.255,Google Cloud,https://cloud.google.com/
+34.184.184.0,34.184.207.255,Google Cloud,https://cloud.google.com/
 34.185.64.0,34.187.255.255,Google Cloud,https://cloud.google.com/
 34.192.0.0,34.255.255.255,Amazon AWS,http://www.amazon.com/aws/
 35.42.0.0,35.45.255.255,Amazon AWS,http://www.amazon.com/aws/

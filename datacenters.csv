@@ -2,7 +2,6 @@
 1.178.4.0,1.178.11.255,Amazon AWS,http://www.amazon.com/aws/
 1.178.16.0,1.178.31.255,Amazon AWS,http://www.amazon.com/aws/
 1.178.64.0,1.178.65.255,Amazon AWS,http://www.amazon.com/aws/
-1.178.86.0,1.178.86.255,Amazon AWS,http://www.amazon.com/aws/
 1.178.88.0,1.178.95.255,Amazon AWS,http://www.amazon.com/aws/
 1.178.100.0,1.178.103.255,Amazon AWS,http://www.amazon.com/aws/
 1.178.174.0,1.178.174.255,Amazon AWS,http://www.amazon.com/aws/
@@ -935,6 +934,7 @@
 51.136.0.0,51.138.167.255,Microsoft Azure,http://www.windowsazure.com/en-us/
 51.138.176.0,51.138.239.255,Microsoft Azure,http://www.windowsazure.com/en-us/
 51.140.0.0,51.145.255.255,Microsoft Azure,http://www.windowsazure.com/en-us/
+51.151.0.0,51.151.63.255,Amazon AWS,http://www.amazon.com/aws/
 51.168.0.0,51.169.255.255,Amazon AWS,http://www.amazon.com/aws/
 51.200.0.0,51.203.255.255,Amazon AWS,http://www.amazon.com/aws/
 51.224.0.0,51.225.255.255,Amazon AWS,http://www.amazon.com/aws/
